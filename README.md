@@ -36,4 +36,3 @@ This project is actively maintained as part of an ongoing, large-scale archival 
 ## License
 
 This project is licensed under the MIT License.
-# ottoman-genealogy-pipeline
